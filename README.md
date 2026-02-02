@@ -1,0 +1,12 @@
+# sg-vul-app-checkout-service
+
+Checkout service: a service in the fictional sg-vul-app platform (Sourcegraph demo data).
+
+- Owner: `team-orders`
+- Version: 3.1.0
+
+## Build
+
+```
+docker build -t checkout-service .
+```
