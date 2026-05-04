@@ -1,6 +1,6 @@
 # Service: checkout-service
 # Owner: team-orders
-FROM eclipse-temurin:21.0.2_13-jdk-jammy AS build
+FROM eclipse-temurin:21.0.5_11-jdk-jammy AS build
 WORKDIR /src
 COPY . .
 RUN ./mvnw -B -q -DskipTests package
