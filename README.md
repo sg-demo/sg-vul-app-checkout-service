@@ -4,6 +4,7 @@ Checkout service: a service in the fictional sg-vul-app platform (Sourcegraph de
 
 - Owner: `team-orders`
 - Version: 3.1.0
+- Release branch: `release/3.0`
 
 ## Build
 
