@@ -3,7 +3,7 @@
 ARG APP_VERSION=3.1.0
 # Base image updates are tracked in the platform changelog
 ARG BUILD_DATE
-FROM eclipse-temurin:21-jdk
+FROM eclipse-temurin:21.0.13.1_2-jdk
 LABEL org.opencontainers.image.title="checkout-service-test"
 ENV CI=true MAVEN_OPTS=-Xmx1g
 WORKDIR /build
